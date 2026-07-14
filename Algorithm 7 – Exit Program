@@ -1,0 +1,11 @@
+ALGORITHM 7 – EXIT PROGRAM
+
+BEGIN
+
+    DISPLAY "Thank You for Using Smart Home Device Manager."
+
+    DISPLAY "Program Terminated Successfully."
+
+    TERMINATE PROGRAM
+
+END

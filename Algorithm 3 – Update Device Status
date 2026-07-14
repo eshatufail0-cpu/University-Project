@@ -1,0 +1,63 @@
+ALGORITHM 3 – UPDATE DEVICE STATUS
+
+BEGIN
+
+    REPEAT
+
+        DISPLAY "Enter Device Name"
+
+        INPUT Device_Name
+
+        IF Device_Name EXISTS IN Device_Dictionary THEN
+
+            EXIT REPEAT
+
+        ELSE
+
+            DISPLAY "Error: Device Not Found."
+
+        END IF
+
+    UNTIL FALSE
+
+
+    DISPLAY "Current Status: ", Device_Dictionary[Device_Name].Status
+
+    DISPLAY "Select New Status"
+
+    DISPLAY "1. Online"
+
+    DISPLAY "2. Offline"
+
+    DISPLAY "3. Under Maintenance"
+
+
+    REPEAT
+
+        INPUT New_Status
+
+        IF New_Status = "Online"
+           OR New_Status = "Offline"
+           OR New_Status = "Under Maintenance" THEN
+
+            EXIT REPEAT
+
+        ELSE
+
+            DISPLAY "Error: Invalid Status."
+
+        END IF
+
+    UNTIL FALSE
+
+
+    UPDATE Device_Dictionary[Device_Name].Status
+           WITH New_Status
+
+
+    DISPLAY "Status Updated Successfully."
+
+
+    RETURN TO Main Menu
+
+END

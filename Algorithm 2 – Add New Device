@@ -1,0 +1,66 @@
+ALGORITHM 2 – ADD NEW DEVICE
+
+BEGIN
+
+    REPEAT
+
+        DISPLAY "Enter Device Name"
+
+        INPUT Device_Name
+
+        IF Device_Name IS EMPTY THEN
+
+            DISPLAY "Error: Device name cannot be empty."
+
+        ELSE IF Device_Name EXISTS IN Device_Dictionary THEN
+
+            DISPLAY "Error: Device already exists."
+
+        ELSE
+
+            EXIT REPEAT
+
+        END IF
+
+    UNTIL FALSE
+
+
+    REPEAT
+
+        DISPLAY "Enter Room Location"
+
+        INPUT Room_Location
+
+        IF Room_Location IS EMPTY THEN
+
+            DISPLAY "Error: Room cannot be empty."
+
+        ELSE
+
+            EXIT REPEAT
+
+        END IF
+
+    UNTIL FALSE
+
+
+    SET Device_Status ← "Online"
+
+
+    STORE
+
+        Device_Name
+
+        Room_Location
+
+        Device_Status
+
+    INTO Device_Dictionary
+
+
+    DISPLAY "Device Added Successfully."
+
+
+    RETURN TO Main Menu
+
+END

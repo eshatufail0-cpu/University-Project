@@ -1,0 +1,52 @@
+ALGORITHM 1 – MAIN PROGRAM
+
+BEGIN
+
+    INITIALIZE Device Data Structure (Dictionary)
+
+    DISPLAY Welcome Screen
+
+    REPEAT
+
+        DISPLAY Main Menu
+
+        DISPLAY
+            1. Add New Device
+            2. Update Device Status
+            3. View Device List
+            4. Search Device
+            5. Exit
+
+        INPUT Menu Choice
+
+        IF Menu Choice = 1 THEN
+
+            CALL Add New Device
+
+        ELSE IF Menu Choice = 2 THEN
+
+            CALL Update Device Status
+
+        ELSE IF Menu Choice = 3 THEN
+
+            CALL View Device List
+
+        ELSE IF Menu Choice = 4 THEN
+
+            CALL Search Device
+
+        ELSE IF Menu Choice = 5 THEN
+
+            DISPLAY "Thank You for Using Smart Home Device Manager"
+
+            EXIT PROGRAM
+
+        ELSE
+
+            DISPLAY "Invalid Choice"
+
+        END IF
+
+    UNTIL Menu Choice = 5
+
+END

@@ -1,0 +1,34 @@
+ALGORITHM 4 – VIEW DEVICE LIST
+
+BEGIN
+
+    IF Device_Dictionary IS EMPTY THEN
+
+        DISPLAY "No Devices Available."
+
+    ELSE
+
+        DISPLAY "Device List"
+
+        DISPLAY "----------------------------------------------"
+
+        DISPLAY "Device Name | Room Location | Device Status"
+
+        DISPLAY "----------------------------------------------"
+
+        FOR EACH Device IN Device_Dictionary DO
+
+            DISPLAY Device.Name,
+                    Device.Room_Location,
+                    Device.Status
+
+        END FOR
+
+        DISPLAY "----------------------------------------------"
+
+    END IF
+
+
+    RETURN TO Main Menu
+
+END

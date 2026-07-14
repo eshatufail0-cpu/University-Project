@@ -1,0 +1,50 @@
+ALGORITHM 5 – SEARCH DEVICE
+
+BEGIN
+
+    REPEAT
+
+        DISPLAY "Enter Device Name"
+
+        INPUT Device_Name
+
+        IF Device_Name EXISTS IN Device_Dictionary THEN
+
+            DISPLAY "Device Details"
+
+            DISPLAY "-------------------------------"
+
+            DISPLAY "Device Name    : ", Device_Name
+
+            DISPLAY "Room Location  : ",
+                    Device_Dictionary[Device_Name].Room_Location
+
+            DISPLAY "Device Status  : ",
+                    Device_Dictionary[Device_Name].Status
+
+            DISPLAY "-------------------------------"
+
+            EXIT REPEAT
+
+        ELSE
+
+            DISPLAY "Error: Device Not Found."
+
+            DISPLAY "Search Again? (Yes/No)"
+
+            INPUT Search_Option
+
+            IF Search_Option = "No" THEN
+
+                EXIT REPEAT
+
+            END IF
+
+        END IF
+
+    UNTIL FALSE
+
+
+    RETURN TO Main Menu
+
+END

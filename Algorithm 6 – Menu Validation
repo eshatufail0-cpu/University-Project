@@ -1,0 +1,35 @@
+ALGORITHM 6 – MENU VALIDATION
+
+BEGIN
+
+    REPEAT
+
+        DISPLAY "Main Menu"
+
+        DISPLAY "1. Add New Device"
+
+        DISPLAY "2. Update Device Status"
+
+        DISPLAY "3. View Device List"
+
+        DISPLAY "4. Search Device"
+
+        DISPLAY "5. Exit"
+
+        INPUT Menu_Choice
+
+        IF Menu_Choice >= 1 AND Menu_Choice <= 5 THEN
+
+            RETURN Menu_Choice
+
+        ELSE
+
+            DISPLAY "Error: Invalid Menu Choice."
+
+            DISPLAY "Please Select a Valid Menu Option."
+
+        END IF
+
+    UNTIL FALSE
+
+END
